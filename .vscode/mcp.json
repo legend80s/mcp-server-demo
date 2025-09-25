@@ -1,0 +1,28 @@
+{
+	"servers": {
+		"my-mcp-server-2025-9-23": {
+			"type": "stdio",
+			"command": "pnpx",
+			"args": [
+				"@jpisnice/shadcn-ui-mcp-server"
+			]
+		},
+		"my-mcp-server-2025-9-24": {
+			"type": "stdio",
+			"command": "bun",
+			"args": [
+				"run",
+				"src/index.ts"
+			]
+		},
+		"my-mcp-server-2025-9-24-2": {
+			"type": "stdio",
+			"command": "bun",
+			"args": [
+				"run",
+				"src-utils/index.ts"
+			]
+		}
+	},
+	"inputs": []
+}
